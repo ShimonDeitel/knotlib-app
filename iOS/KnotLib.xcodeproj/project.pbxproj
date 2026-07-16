@@ -1,0 +1,540 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		220CAA342DDD4360550EA4CA /* LibraryModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05CB40D79726452EA6E64E67 /* LibraryModelTests.swift */; };
+		2219EDCBA8907F5BC42414C3 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67977B12C9F085895AD1AC5A /* SettingsView.swift */; };
+		2A4E73CD48CFAD50828EA280 /* KnotLibApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98BBE1D8DBF1B5C81006C74A /* KnotLibApp.swift */; };
+		321A483E8BFA442E5731C0FE /* Knot.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6EACEC6A9BF90EBE146E628 /* Knot.swift */; };
+		3671A0CCD8FD1A82526C6BB5 /* DrillView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 013E8D8C14DCEE046B4C1E85 /* DrillView.swift */; };
+		4489AA29FCACB74797BA998D /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77130F0F0F59A749F6E6C9FB /* Store.swift */; };
+		501336A2D5D8EC6C87A34815 /* KnotDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7949042BC3641C260F487DC4 /* KnotDetailView.swift */; };
+		523DDD936462C00EF95B3F63 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9305F5888767E6AFC7EB6CA2 /* Design.swift */; };
+		55A041F651B22A462BB6D94B /* KnotLibTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF3BC4537B782CC67D889C8 /* KnotLibTests.swift */; };
+		58A5894149C855E109C850FD /* CloudSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = D661A4A22640406D454674A1 /* CloudSync.swift */; };
+		5E1779391D2F9A799FEA57A8 /* KnotCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FFA6F152F18C72B77705E66 /* KnotCatalog.swift */; };
+		60919D0D3043BE635D6335F9 /* KnotDiagram.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC7C67F35F13FCDE923E2527 /* KnotDiagram.swift */; };
+		6378F25EFEF072FB3AE1E35C /* ColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3AB589E2BAD99BE59DAE806 /* ColorHex.swift */; };
+		77E697A89F363F27D020BDA5 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D7A31B8E41FD9554C02FB7B /* OnboardingView.swift */; };
+		7C9D33EBD9BA407B75C72F88 /* KnotLib.storekit in Resources */ = {isa = PBXBuildFile; fileRef = E89E5B613D322659EEC41A1A /* KnotLib.storekit */; };
+		8319376BA8375132E64793F5 /* knots.json in Resources */ = {isa = PBXBuildFile; fileRef = B37C87E1951819D403012009 /* knots.json */; };
+		8917FE2F62D8F6C222F56E5D /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB0B8E8C08128161FA59516 /* Models.swift */; };
+		A28B5E733D341BF56A632D81 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = F83BB8E9B83E34AA6EB6022E /* Components.swift */; };
+		A47E2DD2A15932CBAD29FACD /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F80C89D06FFC6334FEDAE62E /* HomeView.swift */; };
+		A960422D207AC020342405C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 857556005215D6B58E4D48BA /* Assets.xcassets */; };
+		BF9C31CA4F90447966A5627C /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC21133E30823A73AE6CEF72 /* RootView.swift */; };
+		C1E511FAA3F8CABC199DFBEB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1DEC86E215E8A8458E74AADF /* PrivacyInfo.xcprivacy */; };
+		D1C9481E355BB678BBA26029 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E424D5225258F0FAE011136 /* PaywallView.swift */; };
+		E35F20F8D39409861B7FEC5D /* AccountManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3268A584B927C031C66BD414 /* AccountManager.swift */; };
+		E5B1097609EEF8372B7F0983 /* LibraryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15FA4F8E03DF1919880ACDDE /* LibraryModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		89BE1E868408B25FD6889800 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1FCC247717FA34A2F036425 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 16586A1F6AB3C6A2F3CF9CD7;
+			remoteInfo = KnotLib;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		013E8D8C14DCEE046B4C1E85 /* DrillView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillView.swift; sourceTree = "<group>"; };
+		05CB40D79726452EA6E64E67 /* LibraryModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryModelTests.swift; sourceTree = "<group>"; };
+		15FA4F8E03DF1919880ACDDE /* LibraryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryModel.swift; sourceTree = "<group>"; };
+		1DEC86E215E8A8458E74AADF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3268A584B927C031C66BD414 /* AccountManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountManager.swift; sourceTree = "<group>"; };
+		43663011666BBF979C0EEA35 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4AB0B8E8C08128161FA59516 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		5E424D5225258F0FAE011136 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		67977B12C9F085895AD1AC5A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		6D7A31B8E41FD9554C02FB7B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		6FFA6F152F18C72B77705E66 /* KnotCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnotCatalog.swift; sourceTree = "<group>"; };
+		77130F0F0F59A749F6E6C9FB /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		7949042BC3641C260F487DC4 /* KnotDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnotDetailView.swift; sourceTree = "<group>"; };
+		7A39DDA795DB176665F9C40F /* KnotLib.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KnotLib.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		857556005215D6B58E4D48BA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9305F5888767E6AFC7EB6CA2 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		98BBE1D8DBF1B5C81006C74A /* KnotLibApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnotLibApp.swift; sourceTree = "<group>"; };
+		B37C87E1951819D403012009 /* knots.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = knots.json; sourceTree = "<group>"; };
+		BFF3BC4537B782CC67D889C8 /* KnotLibTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnotLibTests.swift; sourceTree = "<group>"; };
+		C5E720C28DB22883BD29D437 /* KnotLib.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KnotLib.entitlements; sourceTree = "<group>"; };
+		D661A4A22640406D454674A1 /* CloudSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSync.swift; sourceTree = "<group>"; };
+		E3AB589E2BAD99BE59DAE806 /* ColorHex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorHex.swift; sourceTree = "<group>"; };
+		E6EACEC6A9BF90EBE146E628 /* Knot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Knot.swift; sourceTree = "<group>"; };
+		E89E5B613D322659EEC41A1A /* KnotLib.storekit */ = {isa = PBXFileReference; path = KnotLib.storekit; sourceTree = "<group>"; };
+		EC7C67F35F13FCDE923E2527 /* KnotDiagram.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnotDiagram.swift; sourceTree = "<group>"; };
+		F4A58C4D2D1EB2BA9C6295AB /* KnotLibTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KnotLibTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F80C89D06FFC6334FEDAE62E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F83BB8E9B83E34AA6EB6022E /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		FC21133E30823A73AE6CEF72 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0E0AA4051E8309D2274E0EA8 = {
+			isa = PBXGroup;
+			children = (
+				612FD2237B59CBB15E673C28 /* KnotLib */,
+				995186FDB44C47917C1E7C72 /* KnotLibTests */,
+				13128502AEA005CCB512EB14 /* Shared */,
+				E89E5B613D322659EEC41A1A /* KnotLib.storekit */,
+				6A4B4F89EF91299F9B8D62D4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		13128502AEA005CCB512EB14 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E3AB589E2BAD99BE59DAE806 /* ColorHex.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		612FD2237B59CBB15E673C28 /* KnotLib */ = {
+			isa = PBXGroup;
+			children = (
+				A421814BB8CCFA66E900FFA1 /* Resources */,
+				3268A584B927C031C66BD414 /* AccountManager.swift */,
+				857556005215D6B58E4D48BA /* Assets.xcassets */,
+				D661A4A22640406D454674A1 /* CloudSync.swift */,
+				F83BB8E9B83E34AA6EB6022E /* Components.swift */,
+				9305F5888767E6AFC7EB6CA2 /* Design.swift */,
+				013E8D8C14DCEE046B4C1E85 /* DrillView.swift */,
+				F80C89D06FFC6334FEDAE62E /* HomeView.swift */,
+				43663011666BBF979C0EEA35 /* Info.plist */,
+				E6EACEC6A9BF90EBE146E628 /* Knot.swift */,
+				6FFA6F152F18C72B77705E66 /* KnotCatalog.swift */,
+				7949042BC3641C260F487DC4 /* KnotDetailView.swift */,
+				EC7C67F35F13FCDE923E2527 /* KnotDiagram.swift */,
+				C5E720C28DB22883BD29D437 /* KnotLib.entitlements */,
+				98BBE1D8DBF1B5C81006C74A /* KnotLibApp.swift */,
+				15FA4F8E03DF1919880ACDDE /* LibraryModel.swift */,
+				4AB0B8E8C08128161FA59516 /* Models.swift */,
+				6D7A31B8E41FD9554C02FB7B /* OnboardingView.swift */,
+				5E424D5225258F0FAE011136 /* PaywallView.swift */,
+				1DEC86E215E8A8458E74AADF /* PrivacyInfo.xcprivacy */,
+				FC21133E30823A73AE6CEF72 /* RootView.swift */,
+				67977B12C9F085895AD1AC5A /* SettingsView.swift */,
+				77130F0F0F59A749F6E6C9FB /* Store.swift */,
+			);
+			path = KnotLib;
+			sourceTree = "<group>";
+		};
+		6A4B4F89EF91299F9B8D62D4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7A39DDA795DB176665F9C40F /* KnotLib.app */,
+				F4A58C4D2D1EB2BA9C6295AB /* KnotLibTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		995186FDB44C47917C1E7C72 /* KnotLibTests */ = {
+			isa = PBXGroup;
+			children = (
+				BFF3BC4537B782CC67D889C8 /* KnotLibTests.swift */,
+				05CB40D79726452EA6E64E67 /* LibraryModelTests.swift */,
+			);
+			path = KnotLibTests;
+			sourceTree = "<group>";
+		};
+		A421814BB8CCFA66E900FFA1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B37C87E1951819D403012009 /* knots.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		16586A1F6AB3C6A2F3CF9CD7 /* KnotLib */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A2C476732BCB3FEF47739BE /* Build configuration list for PBXNativeTarget "KnotLib" */;
+			buildPhases = (
+				DFE1A22757890BE91B40326E /* Sources */,
+				D2C776FED120D455E8E92528 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KnotLib;
+			packageProductDependencies = (
+			);
+			productName = KnotLib;
+			productReference = 7A39DDA795DB176665F9C40F /* KnotLib.app */;
+			productType = "com.apple.product-type.application";
+		};
+		66568D6165D3069C6FEAFE0D /* KnotLibTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7637CAF1BFD904EFA4C048F /* Build configuration list for PBXNativeTarget "KnotLibTests" */;
+			buildPhases = (
+				657ABF4ACFFCA7EA70A5F111 /* Sources */,
+				A72B6822EDC954B980A9B759 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F2C94BDE383A2316F0F81AD8 /* PBXTargetDependency */,
+			);
+			name = KnotLibTests;
+			packageProductDependencies = (
+			);
+			productName = KnotLibTests;
+			productReference = F4A58C4D2D1EB2BA9C6295AB /* KnotLibTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1FCC247717FA34A2F036425 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					16586A1F6AB3C6A2F3CF9CD7 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					66568D6165D3069C6FEAFE0D = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B35D638CD9B1201AE9996091 /* Build configuration list for PBXProject "KnotLib" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0E0AA4051E8309D2274E0EA8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6A4B4F89EF91299F9B8D62D4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				16586A1F6AB3C6A2F3CF9CD7 /* KnotLib */,
+				66568D6165D3069C6FEAFE0D /* KnotLibTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A72B6822EDC954B980A9B759 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C9D33EBD9BA407B75C72F88 /* KnotLib.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2C776FED120D455E8E92528 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A960422D207AC020342405C3 /* Assets.xcassets in Resources */,
+				C1E511FAA3F8CABC199DFBEB /* PrivacyInfo.xcprivacy in Resources */,
+				8319376BA8375132E64793F5 /* knots.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		657ABF4ACFFCA7EA70A5F111 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55A041F651B22A462BB6D94B /* KnotLibTests.swift in Sources */,
+				220CAA342DDD4360550EA4CA /* LibraryModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFE1A22757890BE91B40326E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E35F20F8D39409861B7FEC5D /* AccountManager.swift in Sources */,
+				58A5894149C855E109C850FD /* CloudSync.swift in Sources */,
+				6378F25EFEF072FB3AE1E35C /* ColorHex.swift in Sources */,
+				A28B5E733D341BF56A632D81 /* Components.swift in Sources */,
+				523DDD936462C00EF95B3F63 /* Design.swift in Sources */,
+				3671A0CCD8FD1A82526C6BB5 /* DrillView.swift in Sources */,
+				A47E2DD2A15932CBAD29FACD /* HomeView.swift in Sources */,
+				321A483E8BFA442E5731C0FE /* Knot.swift in Sources */,
+				5E1779391D2F9A799FEA57A8 /* KnotCatalog.swift in Sources */,
+				501336A2D5D8EC6C87A34815 /* KnotDetailView.swift in Sources */,
+				60919D0D3043BE635D6335F9 /* KnotDiagram.swift in Sources */,
+				2A4E73CD48CFAD50828EA280 /* KnotLibApp.swift in Sources */,
+				E5B1097609EEF8372B7F0983 /* LibraryModel.swift in Sources */,
+				8917FE2F62D8F6C222F56E5D /* Models.swift in Sources */,
+				77E697A89F363F27D020BDA5 /* OnboardingView.swift in Sources */,
+				D1C9481E355BB678BBA26029 /* PaywallView.swift in Sources */,
+				BF9C31CA4F90447966A5627C /* RootView.swift in Sources */,
+				2219EDCBA8907F5BC42414C3 /* SettingsView.swift in Sources */,
+				4489AA29FCACB74797BA998D /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F2C94BDE383A2316F0F81AD8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 16586A1F6AB3C6A2F3CF9CD7 /* KnotLib */;
+			targetProxy = 89BE1E868408B25FD6889800 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		62341FC05314F0CDE9BDBE86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KnotLib/KnotLib.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KnotLib/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.knotlib;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8CCD1E08F7C3DFF2DED3CD8D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8E3A13AA7CD944973C4BF604 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = KnotLib/KnotLib.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KnotLib/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.knotlib;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9BABECC4EB107DC8A4122E48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A6FAAEFA75360C49DF81336D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.knotlib.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KnotLib.app/KnotLib";
+			};
+			name = Debug;
+		};
+		CD06D59D39496BC6D85F22AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.knotlib.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KnotLib.app/KnotLib";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A2C476732BCB3FEF47739BE /* Build configuration list for PBXNativeTarget "KnotLib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8E3A13AA7CD944973C4BF604 /* Debug */,
+				62341FC05314F0CDE9BDBE86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A7637CAF1BFD904EFA4C048F /* Build configuration list for PBXNativeTarget "KnotLibTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6FAAEFA75360C49DF81336D /* Debug */,
+				CD06D59D39496BC6D85F22AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B35D638CD9B1201AE9996091 /* Build configuration list for PBXProject "KnotLib" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BABECC4EB107DC8A4122E48 /* Debug */,
+				8CCD1E08F7C3DFF2DED3CD8D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1FCC247717FA34A2F036425 /* Project object */;
+}
